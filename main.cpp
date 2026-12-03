@@ -18,16 +18,6 @@ void digit_sum() {
     (void)total;
 }
 
-void count_bits() {
-    unsigned int n = 0b10110101u;
-    int bits = 0;
-    while (n != 0) {
-        bits += static_cast<int>(n & 1u);
-        n >>= 1;
-    }
-    (void)bits;
-}
-
 void digit_count() {
     int n = 1234567;
     int digits = 0;
@@ -36,19 +26,16 @@ void digit_count() {
 }
 
 extern "C" int cedar_bridge();
-extern "C" void golden_haven();
-extern "C" void calm_haven();
-extern "C" void bright_delta();
-extern "C" void misty_orbit();
+extern "C" void calm_hollow();
+extern "C" void silver_boulder();
+extern "C" void verdant_cove();
 
 int main() {
     count_zeros();
     digit_sum();
-    count_bits();
     digit_count();
-    golden_haven();
-    calm_haven();
-    bright_delta();
-    misty_orbit();
+    calm_hollow();
+    silver_boulder();
+    verdant_cove();
     return cedar_bridge();
 }
